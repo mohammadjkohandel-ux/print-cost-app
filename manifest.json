@@ -1,0 +1,1 @@
+{"name": "محاسبه قیمت پرینت", "short_name": "قیمت پرینت", "start_url": "./", "display": "standalone", "dir": "rtl", "lang": "fa", "background_color": "#eef1f3", "theme_color": "#0b6e69", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
